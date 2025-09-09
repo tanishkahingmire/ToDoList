@@ -1,0 +1,128 @@
+@charset "UTF-8";
+
+
+/* Centering background */
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header-bar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.header-bar h2 {
+  color: white;
+  margin: 0;
+}
+
+.btn-custom {
+  border-radius: 20px;
+  padding: 6px 20px;
+  font-weight: 500;
+  background-color: white;
+}
+
+/* Image with caption */
+.img-container {
+  text-align: center;
+}
+
+.img-container img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.caption {
+  font-size: 1.2rem;
+  color: #333;
+  font-style: italic;
+}
+
+/* Full-width orange footer bar */
+.footer-bar {
+  background-color:orange;
+  height: 50px;
+  width: 100%;
+  margin-top: auto; /* pushes it to the bottom */
+}
+
+/* Login card */
+.login-card {
+  width: 350px;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+ 
+}
+
+/* Card title */
+.login-card h3 {
+  color: #0d6efd; /* bootstrap blue */
+  font-weight: bold;
+}
+.btn-login {
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 10px;
+  background-color: #007bff; /* Blue */
+  border: none;
+}
+
+/* Registration Card Styling */
+.registration-card {
+  width: 400px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  background: #ffffff;
+}
+
+/* Form heading */
+.registration-card h3 {
+  color: #28a745; /* Green heading */
+  font-weight: bold;
+}
+
+/* Input fields */
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #ced4da;
+}
+
+/* Input focus effect */
+.form-control:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+}
+
+/* Register button */
+.btn-res {
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 10px;
+  background-color: #007bff; /* Blue */
+  border: none;
+}
+.navbar-custom {
+            background-color: #ff5722;
+}
+.container-box {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width:400px
+        }
